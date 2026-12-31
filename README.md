@@ -10,7 +10,7 @@ The interactive Power BI dashboard contains four pages:
 3. Customer Analysis
 4. Delivery Performance
 
-**Download the Power BI Dashboard:** [View and download the latest release](PASTE_YOUR_GITHUB_RELEASE_URL_HERE)
+**View Power BI Dashboard:** [Open the Power BI Dashboard Release](https://github.com/dharmi-30/Olist-Ecommerce-Business-Intelligence/releases/tag/v1.0)
 
 ## Jupyter Notebooks
 
