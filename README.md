@@ -83,3 +83,9 @@ Olist-Ecommerce-Business-Intelligence/
 ├── sql/
 └── README.md
 ```
+
+## Conclusion
+
+This project demonstrates an end-to-end e-commerce data analysis workflow, from data understanding and cleaning to exploratory analysis, SQL querying, machine learning, and interactive Power BI reporting.
+
+The goal is to turn raw e-commerce data into meaningful business insights that can support better business decisions.
